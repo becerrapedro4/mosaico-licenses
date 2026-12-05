@@ -1,4 +1,12 @@
 {
   "version": 1,
-  "licenses": []
+  "licenses": [
+    {
+      "code": "AECCY-AAHUE-XWPSA",
+      "days": 7,
+      "perpetual": false,
+      "startsAt": "2026-12-04T00:00:00.000Z",
+      "issuedAt": "2026-12-05T00:41:41.214Z"
+    }
+  ]
 }
